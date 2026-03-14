@@ -1,0 +1,171 @@
+/* Customized CSS for Assignment 1 */
+
+/* Tweak colors and fonts compared to Lab 1B */
+body {
+    font-family: 'Nunito', sans-serif !important;
+    background-color: #f4f7f6 !important;
+}
+
+#header {
+    background-color: #2c3e50 !important;
+    border-bottom: 5px solid #18bc9c !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#menu {
+    background-color: #34495e !important;
+}
+
+#nav a {
+    color: #ecf0f1 !important;
+    font-size: 16px !important;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+#nav a:hover {
+    color: #18bc9c !important;
+    text-shadow: 0px 0px 8px rgba(24, 188, 156, 0.6);
+}
+
+/* Adjust layout structure */
+#body {
+    width: 90% !important;
+    max-width: 1200px !important;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#main {
+    padding: 30px;
+    display: flex; /* So aside and article can sit side by side */
+    gap: 20px;
+}
+
+article {
+    flex: 3;
+}
+
+aside#search-panel {
+    flex: 1;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+#footer {
+    background-color: #ecf0f1 !important;
+    color: #7f8c8d !important;
+    padding: 20px 0 !important;
+    text-align: center;
+    border-top: 1px solid #ddd;
+}
+
+/* Form Styles */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn-primary {
+    background-color: #18bc9c;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #128f76;
+}
+
+/* Table Zebra Striping (Step 8) using 3 colors */
+table.search-results-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table.search-results-table th, table.search-results-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+table.search-results-table th {
+    background-color: #34495e;
+    color: white;
+    cursor: pointer; /* for tablesorter */
+}
+table.search-results-table th:hover {
+    background-color: #2c3e50;
+}
+
+/* Every 3rd row styles (3-color zebra striping) */
+table.search-results-table tbody tr:nth-child(3n+1) {
+    background-color: #ffffff;
+}
+table.search-results-table tbody tr:nth-child(3n+2) {
+    background-color: #f1f8e9; /* Light green */
+}
+table.search-results-table tbody tr:nth-child(3n) {
+    background-color: #e3f2fd; /* Light blue */
+}
+
+/* Image Popup Modal */
+#image-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+    margin: 5% auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}

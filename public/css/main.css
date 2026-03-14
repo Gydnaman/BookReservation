@@ -1,0 +1,155 @@
+html {
+    font-size: 16px;
+    margin-bottom: 1px;
+    min-height: 100%;
+}
+
+a {
+    color: #0F67A1;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+body {
+    background: none repeat scroll 0 0 #282828;
+    font-family: 'Comic Sans MS';
+    font-size: 12px;
+    height: 575px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#wrapper {
+    margin: 0 auto;
+    width: 600px;
+}
+
+#wrapper {
+    background: none repeat-y scroll left top black;
+}
+
+#menu {
+    background: url("../Images/layout/header.gif") no-repeat scroll center center transparent;
+    height: 58px;
+    padding-left: 10%;
+    padding-right: 0;
+    position: relative;
+    width: 90%;
+}
+
+#nav {
+    float: right;
+    list-style: none outside none;
+    margin: 20px 400px 0 0;
+    padding: 0;
+}
+
+#nav li {
+    float: left;
+    padding: 0 15px 0 0;
+}
+
+#nav li a {
+    color: #666666;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+#nav li a.selected {
+    color: #333333;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+#body {
+    padding-left: 4%;
+    padding-right: 4%;
+    position: relative;
+    width: 92%;
+}
+
+#header {
+    background: url("../Images/layout/body_header.gif") no-repeat scroll center center transparent;
+    height: 25px;
+}
+
+#main {
+    background: url("../Images/layout/body.gif") repeat-y scroll center center transparent;
+    border-collapse: collapse;
+    color: #444444;
+    height: auto;
+    min-height: 575px;
+    padding: 10px;
+    text-align: center;
+}
+
+#footer {
+    background: url("../Images/layout/body_footer.gif") no-repeat scroll center center transparent;
+    height: 60px;
+}
+
+.loading {
+    background: url("../Images/layout/load.gif") no-repeat scroll center center transparent;
+    display: none;
+    height: 48px;
+}
+
+div#test {
+    color: #444444;
+    height: auto;
+    min-height: 575px;
+    text-align: left;
+}
+
+div#content {
+    background: url("../Images/layout/body.gif") repeat-y scroll center center transparent;
+    color: #444444;
+    height: auto;
+    min-height: 575px;
+    padding: 0;
+}
+
+#content {}
+
+#content h1 {
+    font-size: 2.4em;
+    font-weight: normal;
+    line-height: 32px;
+    margin: 0 0 50px;
+}
+
+#content p {
+    color: black;
+    font-size: 1.4em;
+    line-height: 22px;
+    margin-bottom: 20px;
+}
+
+#gallery {
+    position: relative;
+}
+
+#pictures {
+    height: auto;
+    position: relative;
+    width: 60%;
+}
+
+#pictures img {
+    left: 80px;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 100%;
+}
+
+#prev,
+#next {
+    font-size: 1em;
+    margin-top: 380px;
+    text-align: center;
+}
